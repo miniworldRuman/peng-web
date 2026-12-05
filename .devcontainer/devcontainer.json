@@ -1,4 +1,4 @@
 {
-  "image": "ghcr.io/miniworldruman/ruman-bt:sha256-0ba357e41a290f47cb6a2a43a220b42d7f609a92a1a75ad4c85211afcdb8d552.sig",
+  "image": "ghcr.io/jsburckhardt/devcontainer-features/opencode:1",
   "features": {}
 }
